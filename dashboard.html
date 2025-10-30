@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ETEC LAURO GOMES - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h1>ETEC LAURO GOMES</h1>
+                    <span class="user-welcome" id="userWelcome">Bem-vindo!</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="dashboard.html" class="nav-link active">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="courses.html" class="nav-link">Cursos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="teachers.html" class="nav-link">Professores</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="subjects.html" class="nav-link">Matérias</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">Saiba Mais</a>
+                    </li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="logout-btn" onclick="logout()">Sair</button>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="dashboard-main">
+        <!-- Card principal de notícias -->
+        <section class="news-section">
+            <div class="container">
+                <h2 class="section-title">Notícias e Atualizações</h2>
+                <div class="news-card">
+                    <div class="news-carousel" id="newsCarousel">
+                        <div class="news-item active">
+                            <div class="news-image">
+                                <div class="placeholder-image">📚</div>
+                            </div>
+                            <div class="news-content">
+                                <h3>Início das Aulas 2024</h3>
+                                <p>As aulas do primeiro semestre de 2024 começam no dia 15 de fevereiro. Confira o calendário acadêmico completo.</p>
+                                <span class="news-date">15 de Janeiro, 2024</span>
+                            </div>
+                        </div>
+                        <div class="news-item">
+                            <div class="news-image">
+                                <div class="placeholder-image">🏆</div>
+                            </div>
+                            <div class="news-content">
+                                <h3>Olimpíada de Matemática</h3>
+                                <p>Nossos alunos se destacaram na OBMEP 2023. Parabéns aos medalhistas!</p>
+                                <span class="news-date">10 de Janeiro, 2024</span>
+                            </div>
+                        </div>
+                        <div class="news-item">
+                            <div class="news-image">
+                                <div class="placeholder-image">🔧</div>
+                            </div>
+                            <div class="news-content">
+                                <h3>Novo Laboratório de Informática</h3>
+                                <p>Inauguramos nosso novo laboratório com equipamentos de última geração.</p>
+                                <span class="news-date">5 de Janeiro, 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-controls">
+                        <button class="carousel-btn prev" onclick="changeNews(-1)">‹</button>
+                        <div class="carousel-dots">
+                            <span class="dot active" onclick="currentNews(1)"></span>
+                            <span class="dot" onclick="currentNews(2)"></span>
+                            <span class="dot" onclick="currentNews(3)"></span>
+                        </div>
+                        <button class="carousel-btn next" onclick="changeNews(1)">›</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cards de navegação -->
+        <section class="dashboard-cards">
+            <div class="container">
+                <div class="cards-grid">
+                    <!-- Card de Cursos -->
+                    <div class="dashboard-card courses-card" onclick="navigateTo('courses.html')">
+                        <div class="card-icon">🎓</div>
+                        <h3>Cursos</h3>
+                        <p>Conheça todos os cursos técnicos oferecidos pela ETEC LAURO GOMES</p>
+                        <div class="card-stats">
+                            <span class="stat-number">8</span>
+                            <span class="stat-label">Cursos Disponíveis</span>
+                        </div>
+                    </div>
+
+                    <!-- Card de Matérias -->
+                    <div class="dashboard-card subjects-card" onclick="navigateTo('subjects.html')">
+                        <div class="card-icon">📖</div>
+                        <h3>Matérias</h3>
+                        <p>Explore as disciplinas do ensino médio e técnico</p>
+                        <div class="card-stats">
+                            <span class="stat-number">25</span>
+                            <span class="stat-label">Disciplinas</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card de Professores -->
+                <div class="teachers-section">
+                    <div class="dashboard-card teachers-card" onclick="navigateTo('teachers.html')">
+                        <div class="card-header">
+                            <div class="card-icon">👨‍🏫</div>
+                            <div class="card-title">
+                                <h3>Professores</h3>
+                                <p>Conheça nosso corpo docente</p>
+                            </div>
+                        </div>
+                        <div class="teachers-preview">
+                            <div class="teacher-item">
+                                <div class="teacher-avatar">MS</div>
+                                <span>Maria Santos</span>
+                            </div>
+                            <div class="teacher-item">
+                                <div class="teacher-avatar">JS</div>
+                                <span>João Silva</span>
+                            </div>
+                            <div class="teacher-item">
+                                <div class="teacher-avatar">AC</div>
+                                <span>Ana Costa</span>
+                            </div>
+                            <div class="teacher-item more">
+                                <span>+15 mais</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Saiba Mais e Suporte -->
+        <section class="info-section">
+            <div class="container">
+                <div class="info-grid">
+                    <!-- Card Saiba Mais -->
+                    <div class="info-card about-card" onclick="navigateTo('about.html')">
+                        <div class="card-icon">🏫</div>
+                        <h3>Saiba Mais</h3>
+                        <p>Conheça a história e estrutura da ETEC LAURO GOMES</p>
+                        <button class="card-button">Explorar</button>
+                    </div>
+
+                    <!-- Card Suporte -->
+                    <div class="info-card support-card">
+                        <div class="card-icon">🆘</div>
+                        <h3>Suporte</h3>
+                        <p>Precisa de ajuda? Entre em contato conosco</p>
+                        <div class="support-contacts">
+                            <div class="contact-item">
+                                <span class="contact-icon">📧</span>
+                                <span>suporte@eteclaurogomes.com</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">📞</span>
+                                <span>(11) 99999-9999</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card Redes Sociais -->
+                    <div class="info-card social-card">
+                        <div class="card-icon">📱</div>
+                        <h3>Redes Sociais</h3>
+                        <p>Siga-nos nas redes sociais</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link facebook">Facebook</a>
+                            <a href="#" class="social-link instagram">Instagram</a>
+                            <a href="#" class="social-link twitter">Twitter</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 ETEC LAURO GOMES - Escola Técnica Estadual. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ETEC LAURO GOMES - Saiba Mais</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h1>ETEC LG</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="dashboard.html" class="nav-link">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="courses.html" class="nav-link">Cursos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="teachers.html" class="nav-link">Professores</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="subjects.html" class="nav-link">Matérias</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link active">Saiba Mais</a>
+                    </li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="logout-btn" onclick="logout()">Sair</button>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="about-main">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">Sobre a ETEC LAURO GOMES</h1>
+                <p class="hero-subtitle">Conheça nossa história, missão e estrutura educacional</p>
+            </div>
+            <div class="hero-image">
+                <div class="placeholder-image">
+                    <span>🏫</span>
+                    <p>ETEC LAURO GOMES - Escola Técnica Estadual</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- História da Escola -->
+        <section class="history-section">
+            <div class="container">
+                <h2 class="section-title">Nossa História</h2>
+                <div class="history-content">
+                    <div class="history-text">
+                        <p>
+                            A Escola Técnica Estadual (ETEC LAURO GOMES) foi fundada em 1985 com o objetivo de oferecer 
+                            educação técnica de qualidade para a comunidade local. Ao longo de mais de 35 anos 
+                            de existência, nossa instituição tem se consolidado como referência em ensino técnico 
+                            na região.
+                        </p>
+                        <p>
+                            Inicialmente, a escola oferecia apenas cursos técnicos em áreas tradicionais, mas 
+                            com o passar dos anos, expandiu sua grade curricular para incluir cursos modernos 
+                            em tecnologia da informação, administração e automação industrial.
+                        </p>
+                        <p>
+                            Hoje, a ETEC LAURO GOMES atende mais de 1.200 alunos em cursos técnicos e ensino médio integrado, 
+                            contando com uma equipe de 25 professores qualificados e infraestrutura moderna.
+                        </p>
+                    </div>
+                    <div class="history-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-year">1985</div>
+                            <div class="timeline-content">
+                                <h3>Fundação</h3>
+                                <p>Início das atividades com cursos técnicos tradicionais</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">1995</div>
+                            <div class="timeline-content">
+                                <h3>Expansão</h3>
+                                <p>Inauguração de novos laboratórios e ampliação da estrutura</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2005</div>
+                            <div class="timeline-content">
+                                <h3>Modernização</h3>
+                                <p>Introdução de cursos em tecnologia da informação</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2015</div>
+                            <div class="timeline-content">
+                                <h3>Reforma</h3>
+                                <p>Reforma completa da infraestrutura e novos equipamentos</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2024</div>
+                            <div class="timeline-content">
+                                <h3>Atual</h3>
+                                <p>Plataforma digital e ensino híbrido implementados</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Missão, Visão e Valores -->
+        <section class="mission-section">
+            <div class="container">
+                <h2 class="section-title">Missão, Visão e Valores</h2>
+                <div class="mission-grid">
+                    <div class="mission-card">
+                        <div class="mission-icon">🎯</div>
+                        <h3>Missão</h3>
+                        <p>
+                            Formar profissionais técnicos competentes e cidadãos conscientes, 
+                            preparando-os para o mercado de trabalho e para a vida em sociedade, 
+                            através de uma educação de qualidade e inovadora.
+                        </p>
+                    </div>
+                    <div class="mission-card">
+                        <div class="mission-icon">👁️</div>
+                        <h3>Visão</h3>
+                        <p>
+                            Ser reconhecida como referência em educação técnica, contribuindo 
+                            para o desenvolvimento regional e nacional através da formação de 
+                            profissionais qualificados e empreendedores.
+                        </p>
+                    </div>
+                    <div class="mission-card">
+                        <div class="mission-icon">💎</div>
+                        <h3>Valores</h3>
+                        <ul>
+                            <li>Excelência acadêmica</li>
+                            <li>Inovação e criatividade</li>
+                            <li>Respeito à diversidade</li>
+                            <li>Compromisso social</li>
+                            <li>Ética e transparência</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Estrutura da Escola -->
+        <section class="structure-section">
+            <div class="container">
+                <h2 class="section-title">Nossa Estrutura</h2>
+                <div class="structure-grid">
+                    <div class="structure-item">
+                        <div class="structure-image">
+                            <div class="placeholder-image">🏢</div>
+                        </div>
+                        <div class="structure-content">
+                            <h3>Prédio Principal</h3>
+                            <p>Salas de aula modernas e climatizadas, biblioteca, laboratórios de informática e laboratórios técnicos especializados.</p>
+                        </div>
+                    </div>
+                    <div class="structure-item">
+                        <div class="structure-image">
+                            <div class="placeholder-image">💻</div>
+                        </div>
+                        <div class="structure-content">
+                            <h3>Laboratórios de Informática</h3>
+                            <p>3 laboratórios equipados com computadores de última geração, software especializado e acesso à internet de alta velocidade.</p>
+                        </div>
+                    </div>
+                    <div class="structure-item">
+                        <div class="structure-image">
+                            <div class="placeholder-image">⚙️</div>
+                        </div>
+                        <div class="structure-content">
+                            <h3>Laboratórios Técnicos</h3>
+                            <p>Laboratórios especializados em eletrônica, automação, redes de computadores e outras áreas técnicas.</p>
+                        </div>
+                    </div>
+                    <div class="structure-item">
+                        <div class="structure-image">
+                            <div class="placeholder-image">📚</div>
+                        </div>
+                        <div class="structure-content">
+                            <h3>Biblioteca</h3>
+                            <p>Acervo com mais de 5.000 livros técnicos e didáticos, espaço de estudo e pesquisa, e acesso a bases de dados online.</p>
+                        </div>
+                    </div>
+                    <div class="structure-item">
+                        <div class="structure-image">
+                            <div class="placeholder-image">🏃</div>
+                        </div>
+                        <div class="structure-content">
+                            <h3>Área de Lazer</h3>
+                            <p>Quadra poliesportiva, pátio coberto e áreas verdes para atividades de lazer e esportes.</p>
+                        </div>
+                    </div>
+                    <div class="structure-item">
+                        <div class="structure-image">
+                            <div class="placeholder-image">🍽️</div>
+                        </div>
+                        <div class="structure-content">
+                            <h3>Refeitório</h3>
+                            <p>Refeitório moderno com capacidade para 200 pessoas, oferecendo refeições balanceadas e nutritivas.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Números da Escola -->
+        <section class="stats-section">
+            <div class="container">
+                <h2 class="section-title">Números da ETEC LAURO GOMES</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">👨‍🎓</div>
+                        <div class="stat-number" data-target="1200">0</div>
+                        <div class="stat-label">Alunos</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">👨‍🏫</div>
+                        <div class="stat-number" data-target="25">0</div>
+                        <div class="stat-label">Professores</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🎓</div>
+                        <div class="stat-number" data-target="8">0</div>
+                        <div class="stat-label">Cursos Técnicos</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">📚</div>
+                        <div class="stat-number" data-target="45">0</div>
+                        <div class="stat-label">Disciplinas</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🏆</div>
+                        <div class="stat-number" data-target="95">0</div>
+                        <div class="stat-label">% Aprovação</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">⭐</div>
+                        <div class="stat-number" data-target="4.8">0</div>
+                        <div class="stat-label">Avaliação Média</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeria de Fotos -->
+        <section class="gallery-section">
+            <div class="container">
+                <h2 class="section-title">Galeria de Fotos</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <div class="placeholder-image">🏢</div>
+                        <p>Fachada Principal</p>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="placeholder-image">💻</div>
+                        <p>Laboratório de Informática</p>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="placeholder-image">📚</div>
+                        <p>Biblioteca</p>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="placeholder-image">⚙️</div>
+                        <p>Laboratório Técnico</p>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="placeholder-image">🏃</div>
+                        <p>Quadra Esportiva</p>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="placeholder-image">🍽️</div>
+                        <p>Refeitório</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato e Localização -->
+        <section class="contact-section">
+            <div class="container">
+                <h2 class="section-title">Contato e Localização</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Informações de Contato</h3>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <strong>Endereço:</strong><br>
+                                Rua das Flores, 123<br>
+                                Centro - São Paulo, SP<br>
+                                CEP: 01234-567
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <strong>Telefone:</strong><br>
+                                (11) 99999-9999<br>
+                                (11) 3333-4444
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <strong>Email:</strong><br>
+                                contato@eteclaurogomes.com<br>
+                                secretaria@eteclaurogomes.com
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🕒</span>
+                            <div>
+                                <strong>Horário de Funcionamento:</strong><br>
+                                Segunda a Sexta: 7h às 22h<br>
+                                Sábado: 8h às 12h
+                            </div>
+                        </div>
+                    </div>
+                    <div class="map-container">
+                        <div class="placeholder-image">
+                            <span>🗺️</span>
+                            <p>Mapa de Localização</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 ETEC LAURO GOMES - Escola Técnica Estadual. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="about.js"></script>
+</body>
+</html>

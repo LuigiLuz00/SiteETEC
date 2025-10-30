@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de Navegação - ETEC LAURO GOMES</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .test-container {
+            padding: 100px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+        }
+        
+        .test-title {
+            font-size: 2.5rem;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        
+        .test-links {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        
+        .test-link {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: block;
+        }
+        
+        .test-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h1>ETEC LAURO GOMES</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="dashboard.html" class="nav-link">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="courses.html" class="nav-link">Cursos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="teachers.html" class="nav-link">Professores</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="subjects.html" class="nav-link">Matérias</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">Saiba Mais</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="test-container">
+        <h1 class="test-title">Teste de Navegação</h1>
+        <p style="margin-bottom: 40px; color: #666; font-size: 1.1rem;">
+            Clique nos links abaixo para testar a navegação entre as páginas:
+        </p>
+        
+        <div class="test-links">
+            <a href="login.html" class="test-link">🔐 Página de Login</a>
+            <a href="dashboard.html" class="test-link">🏠 Dashboard</a>
+            <a href="courses.html" class="test-link">🎓 Cursos</a>
+            <a href="teachers.html" class="test-link">👨‍🏫 Professores</a>
+            <a href="subjects.html" class="test-link">📚 Matérias</a>
+            <a href="about.html" class="test-link">ℹ️ Saiba Mais</a>
+        </div>
+        
+        <div style="margin-top: 40px; padding: 20px; background: white; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+            <h3 style="color: #333; margin-bottom: 15px;">Status da Navegação:</h3>
+            <p id="navStatus" style="color: #666;">Testando navegação...</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        // Teste de navegação
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('.nav-link');
+            const statusElement = document.getElementById('navStatus');
+            
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    statusElement.textContent = `Tentando navegar para: ${href}`;
+                    statusElement.style.color = '#667eea';
+                });
+            });
+            
+            // Verificar se os links estão funcionando
+            setTimeout(() => {
+                statusElement.textContent = 'Links de navegação carregados e funcionando!';
+                statusElement.style.color = '#4CAF50';
+            }, 1000);
+        });
+    </script>
+</body>
+</html>

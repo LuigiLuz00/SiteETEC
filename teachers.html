@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ETEC LAURO GOMES - Professores</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="teachers.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h1>ETEC LAURO GOMES</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="dashboard.html" class="nav-link">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="courses.html" class="nav-link">Cursos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="teachers.html" class="nav-link active">Professores</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="subjects.html" class="nav-link">Matérias</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">Saiba Mais</a>
+                    </li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="logout-btn" onclick="logout()">Sair</button>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="teachers-main">
+        <div class="container">
+            <!-- Cabeçalho da página -->
+            <section class="page-header">
+                <h1 class="page-title">PROFESSORES</h1>
+                <p class="page-subtitle">Conheça nosso corpo docente qualificado</p>
+                <div class="search-bar">
+                    <div class="search-container">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" id="teacherSearch" placeholder="Pesquisar professores...">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Filtros -->
+            <section class="filters-section">
+                <h3>Filtros</h3>
+                <div class="filters-grid">
+                    <!-- Filtros por Área -->
+                    <div class="filter-group">
+                        <h4>Área de Atuação</h4>
+                        <div class="filter-buttons">
+                            <button class="filter-btn" data-filter="tecnologia">Tecnologia</button>
+                            <button class="filter-btn" data-filter="administracao">Administração</button>
+                            <button class="filter-btn" data-filter="matematica">Matemática</button>
+                            <button class="filter-btn" data-filter="portugues">Português</button>
+                            <button class="filter-btn" data-filter="ciencias">Ciências</button>
+                        </div>
+                    </div>
+
+                    <!-- Filtros por Turno -->
+                    <div class="filter-group">
+                        <h4>Turno de Aula</h4>
+                        <div class="filter-buttons">
+                            <button class="filter-btn" data-filter="manha">Manhã</button>
+                            <button class="filter-btn" data-filter="tarde">Tarde</button>
+                            <button class="filter-btn" data-filter="noite">Noite</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lista de Professores -->
+            <section class="teachers-section">
+                <div class="teachers-grid" id="teachersGrid">
+                    <!-- Professor 1 -->
+                    <div class="teacher-card" data-area="tecnologia" data-time="manha">
+                        <div class="teacher-avatar">
+                            <div class="avatar-circle">MS</div>
+                        </div>
+                        <div class="teacher-info">
+                            <h3>Maria Santos</h3>
+                            <p class="teacher-title">Coordenadora de Informática</p>
+                            <div class="teacher-details">
+                                <div class="detail-item">
+                                    <span class="detail-icon">📧</span>
+                                    <span>maria.santos@eteclaurogomes.com</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">📞</span>
+                                    <span>(11) 99999-0001</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">🎓</span>
+                                    <span>Mestrado em Ciência da Computação</span>
+                                </div>
+                            </div>
+                            <div class="teacher-subjects">
+                                <h4>Disciplinas:</h4>
+                                <div class="subjects-list">
+                                    <span class="subject-tag">Programação</span>
+                                    <span class="subject-tag">Banco de Dados</span>
+                                    <span class="subject-tag">Desenvolvimento Web</span>
+                                </div>
+                            </div>
+                            <div class="teacher-schedule">
+                                <h4>Horários:</h4>
+                                <p>Segunda a Sexta - 8h às 12h</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Professor 2 -->
+                    <div class="teacher-card" data-area="matematica" data-time="tarde">
+                        <div class="teacher-avatar">
+                            <div class="avatar-circle">JS</div>
+                        </div>
+                        <div class="teacher-info">
+                            <h3>João Silva</h3>
+                            <p class="teacher-title">Professor de Matemática</p>
+                            <div class="teacher-details">
+                                <div class="detail-item">
+                                    <span class="detail-icon">📧</span>
+                                    <span>joao.silva@eteclaurogomes.com</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">📞</span>
+                                    <span>(11) 99999-0002</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">🎓</span>
+                                    <span>Doutorado em Matemática Aplicada</span>
+                                </div>
+                            </div>
+                            <div class="teacher-subjects">
+                                <h4>Disciplinas:</h4>
+                                <div class="subjects-list">
+                                    <span class="subject-tag">Cálculo</span>
+                                    <span class="subject-tag">Álgebra Linear</span>
+                                    <span class="subject-tag">Estatística</span>
+                                </div>
+                            </div>
+                            <div class="teacher-schedule">
+                                <h4>Horários:</h4>
+                                <p>Segunda a Sexta - 13h às 17h</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Professor 3 -->
+                    <div class="teacher-card" data-area="administracao" data-time="noite">
+                        <div class="teacher-avatar">
+                            <div class="avatar-circle">AC</div>
+                        </div>
+                        <div class="teacher-info">
+                            <h3>Ana Costa</h3>
+                            <p class="teacher-title">Coordenadora de Administração</p>
+                            <div class="teacher-details">
+                                <div class="detail-item">
+                                    <span class="detail-icon">📧</span>
+                                    <span>ana.costa@eteclaurogomes.com</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">📞</span>
+                                    <span>(11) 99999-0003</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">🎓</span>
+                                    <span>Mestrado em Administração</span>
+                                </div>
+                            </div>
+                            <div class="teacher-subjects">
+                                <h4>Disciplinas:</h4>
+                                <div class="subjects-list">
+                                    <span class="subject-tag">Gestão Empresarial</span>
+                                    <span class="subject-tag">Marketing</span>
+                                    <span class="subject-tag">Recursos Humanos</span>
+                                </div>
+                            </div>
+                            <div class="teacher-schedule">
+                                <h4>Horários:</h4>
+                                <p>Segunda a Quinta - 19h às 23h</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Professor 4 -->
+                    <div class="teacher-card" data-area="tecnologia" data-time="tarde">
+                        <div class="teacher-avatar">
+                            <div class="avatar-circle">PF</div>
+                        </div>
+                        <div class="teacher-info">
+                            <h3>Pedro Ferreira</h3>
+                            <p class="teacher-title">Professor de Redes</p>
+                            <div class="teacher-details">
+                                <div class="detail-item">
+                                    <span class="detail-icon">📧</span>
+                                    <span>pedro.ferreira@eteclaurogomes.com</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">📞</span>
+                                    <span>(11) 99999-0004</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">🎓</span>
+                                    <span>Especialização em Redes de Computadores</span>
+                                </div>
+                            </div>
+                            <div class="teacher-subjects">
+                                <h4>Disciplinas:</h4>
+                                <div class="subjects-list">
+                                    <span class="subject-tag">Redes de Computadores</span>
+                                    <span class="subject-tag">Segurança da Informação</span>
+                                    <span class="subject-tag">Sistemas Operacionais</span>
+                                </div>
+                            </div>
+                            <div class="teacher-schedule">
+                                <h4>Horários:</h4>
+                                <p>Segunda a Sexta - 13h às 17h</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Professor 5 -->
+                    <div class="teacher-card" data-area="portugues" data-time="manha">
+                        <div class="teacher-avatar">
+                            <div class="avatar-circle">LC</div>
+                        </div>
+                        <div class="teacher-info">
+                            <h3>Lúcia Carvalho</h3>
+                            <p class="teacher-title">Professora de Português</p>
+                            <div class="teacher-details">
+                                <div class="detail-item">
+                                    <span class="detail-icon">📧</span>
+                                    <span>lucia.carvalho@eteclaurogomes.com</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">📞</span>
+                                    <span>(11) 99999-0005</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">🎓</span>
+                                    <span>Mestrado em Letras</span>
+                                </div>
+                            </div>
+                            <div class="teacher-subjects">
+                                <h4>Disciplinas:</h4>
+                                <div class="subjects-list">
+                                    <span class="subject-tag">Português</span>
+                                    <span class="subject-tag">Literatura</span>
+                                    <span class="subject-tag">Redação</span>
+                                </div>
+                            </div>
+                            <div class="teacher-schedule">
+                                <h4>Horários:</h4>
+                                <p>Segunda a Sexta - 8h às 12h</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Professor 6 -->
+                    <div class="teacher-card" data-area="ciencias" data-time="tarde">
+                        <div class="teacher-avatar">
+                            <div class="avatar-circle">RC</div>
+                        </div>
+                        <div class="teacher-info">
+                            <h3>Roberto Campos</h3>
+                            <p class="teacher-title">Professor de Física</p>
+                            <div class="teacher-details">
+                                <div class="detail-item">
+                                    <span class="detail-icon">📧</span>
+                                    <span>roberto.campos@eteclaurogomes.com</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">📞</span>
+                                    <span>(11) 99999-0006</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">🎓</span>
+                                    <span>Doutorado em Física</span>
+                                </div>
+                            </div>
+                            <div class="teacher-subjects">
+                                <h4>Disciplinas:</h4>
+                                <div class="subjects-list">
+                                    <span class="subject-tag">Física</span>
+                                    <span class="subject-tag">Física Aplicada</span>
+                                    <span class="subject-tag">Laboratório de Física</span>
+                                </div>
+                            </div>
+                            <div class="teacher-schedule">
+                                <h4>Horários:</h4>
+                                <p>Segunda a Sexta - 13h às 17h</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Estatísticas dos Professores -->
+            <section class="stats-section">
+                <h2>Estatísticas do Corpo Docente</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">👨‍🏫</div>
+                        <div class="stat-number">25</div>
+                        <div class="stat-label">Professores</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🎓</div>
+                        <div class="stat-number">18</div>
+                        <div class="stat-label">Mestres/Doutores</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">📚</div>
+                        <div class="stat-number">45</div>
+                        <div class="stat-label">Disciplinas</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">⭐</div>
+                        <div class="stat-number">4.8</div>
+                        <div class="stat-label">Avaliação Média</div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 ETEC LAURO GOMES - Escola Técnica Estadual. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="teachers.js"></script>
+</body>
+</html>

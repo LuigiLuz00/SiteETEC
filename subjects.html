@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ETEC LAURO GOMES - Matérias</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="subjects.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h1>ETEC LAURO GOMES</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="dashboard.html" class="nav-link">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="courses.html" class="nav-link">Cursos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="teachers.html" class="nav-link">Professores</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="subjects.html" class="nav-link active">Matérias</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">Saiba Mais</a>
+                    </li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="logout-btn" onclick="logout()">Sair</button>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="subjects-main">
+        <div class="container">
+            <!-- Cabeçalho da página -->
+            <section class="page-header">
+                <h1 class="page-title">MATÉRIAS</h1>
+                <p class="page-subtitle">Explore todas as disciplinas oferecidas pela ETEC LAURO GOMES</p>
+                <div class="search-bar">
+                    <div class="search-container">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" id="subjectSearch" placeholder="Pesquisar matérias...">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Filtros -->
+            <section class="filters-section">
+                <h3>Filtros</h3>
+                <div class="filters-grid">
+                    <!-- Filtros por Nível -->
+                    <div class="filter-group">
+                        <h4>Nível de Ensino</h4>
+                        <div class="filter-buttons">
+                            <button class="filter-btn" data-filter="medio">Ensino Médio</button>
+                            <button class="filter-btn" data-filter="tecnico">Técnico</button>
+                            <button class="filter-btn" data-filter="ambos">Ambos</button>
+                        </div>
+                    </div>
+
+                    <!-- Filtros por Área -->
+                    <div class="filter-group">
+                        <h4>Área de Conhecimento</h4>
+                        <div class="filter-buttons">
+                            <button class="filter-btn" data-filter="exatas">Exatas</button>
+                            <button class="filter-btn" data-filter="humanas">Humanas</button>
+                            <button class="filter-btn" data-filter="biologicas">Biológicas</button>
+                            <button class="filter-btn" data-filter="tecnologia">Tecnologia</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Matérias do Ensino Médio -->
+            <section class="subjects-section">
+                <h2 class="section-title">Ensino Médio</h2>
+                <div class="subjects-grid" id="medioSubjects">
+                    <!-- Matemática -->
+                    <div class="subject-card" data-level="medio" data-area="exatas">
+                        <div class="subject-header">
+                            <div class="subject-icon">📐</div>
+                            <div class="subject-info">
+                                <h3>Matemática</h3>
+                                <span class="subject-level">Ensino Médio</span>
+                            </div>
+                        </div>
+                        <div class="subject-content">
+                            <p class="subject-description">
+                                Desenvolvimento do raciocínio lógico e resolução de problemas através de conceitos matemáticos fundamentais.
+                            </p>
+                            <div class="subject-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Carga Horária:</span>
+                                    <span class="detail-value">240h/ano</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Professores:</span>
+                                    <span class="detail-value">3</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Turmas:</span>
+                                    <span class="detail-value">8</span>
+                                </div>
+                            </div>
+                            <div class="subject-topics">
+                                <h4>Principais Tópicos:</h4>
+                                <ul class="topics-list">
+                                    <li>Álgebra</li>
+                                    <li>Geometria</li>
+                                    <li>Trigonometria</li>
+                                    <li>Funções</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Português -->
+                    <div class="subject-card" data-level="medio" data-area="humanas">
+                        <div class="subject-header">
+                            <div class="subject-icon">📚</div>
+                            <div class="subject-info">
+                                <h3>Português</h3>
+                                <span class="subject-level">Ensino Médio</span>
+                            </div>
+                        </div>
+                        <div class="subject-content">
+                            <p class="subject-description">
+                                Desenvolvimento da comunicação oral e escrita, interpretação de textos e literatura brasileira.
+                            </p>
+                            <div class="subject-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Carga Horária:</span>
+                                    <span class="detail-value">200h/ano</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Professores:</span>
+                                    <span class="detail-value">2</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Turmas:</span>
+                                    <span class="detail-value">8</span>
+                                </div>
+                            </div>
+                            <div class="subject-topics">
+                                <h4>Principais Tópicos:</h4>
+                                <ul class="topics-list">
+                                    <li>Gramática</li>
+                                    <li>Literatura</li>
+                                    <li>Redação</li>
+                                    <li>Interpretação</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Física -->
+                    <div class="subject-card" data-level="medio" data-area="exatas">
+                        <div class="subject-header">
+                            <div class="subject-icon">⚡</div>
+                            <div class="subject-info">
+                                <h3>Física</h3>
+                                <span class="subject-level">Ensino Médio</span>
+                            </div>
+                        </div>
+                        <div class="subject-content">
+                            <p class="subject-description">
+                                Estudo dos fenômenos naturais e suas leis, com ênfase em experimentação e aplicações práticas.
+                            </p>
+                            <div class="subject-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Carga Horária:</span>
+                                    <span class="detail-value">160h/ano</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Professores:</span>
+                                    <span class="detail-value">2</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Turmas:</span>
+                                    <span class="detail-value">8</span>
+                                </div>
+                            </div>
+                            <div class="subject-topics">
+                                <h4>Principais Tópicos:</h4>
+                                <ul class="topics-list">
+                                    <li>Mecânica</li>
+                                    <li>Termodinâmica</li>
+                                    <li>Eletricidade</li>
+                                    <li>Óptica</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Química -->
+                    <div class="subject-card" data-level="medio" data-area="biologicas">
+                        <div class="subject-header">
+                            <div class="subject-icon">🧪</div>
+                            <div class="subject-info">
+                                <h3>Química</h3>
+                                <span class="subject-level">Ensino Médio</span>
+                            </div>
+                        </div>
+                        <div class="subject-content">
+                            <p class="subject-description">
+                                Estudo da matéria, suas propriedades, transformações e aplicações no cotidiano.
+                            </p>
+                            <div class="subject-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Carga Horária:</span>
+                                    <span class="detail-value">160h/ano</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Professores:</span>
+                                    <span class="detail-value">2</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Turmas:</span>
+                                    <span class="detail-value">8</span>
+                                </div>
+                            </div>
+                            <div class="subject-topics">
+                                <h4>Principais Tópicos:</h4>
+                                <ul class="topics-list">
+                                    <li>Química Orgânica</li>
+                                    <li>Química Inorgânica</li>
+                                    <li>Físico-Química</li>
+                                    <li>Química Analítica</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Biologia -->
+                    <div class="subject-card" data-level="medio" data-area="biologicas">
+                        <div class="subject-header">
+                            <div class="subject-icon">🧬</div>
+                            <div class="subject-info">
+                                <h3>Biologia</h3>
+                                <span class="subject-level">Ensino Médio</span>
+                            </div>
+                        </div>
+                        <div class="subject-content">
+                            <p class="subject-description">
+                                Estudo da vida e dos seres vivos, suas características, evolução e interações.
+                            </p>
+                            <div class="subject-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Carga Horária:</span>
+                                    <span class="detail-value">160h/ano</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Professores:</span>
+                                    <span class="detail-value">2</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Turmas:</span>
+                                    <span class="detail-value">8</span>
+                                </div>
+                            </div>
+                            <div class="subject-topics">
+                                <h4>Principais Tópicos:</h4>
+                                <ul class="topics-list">
+                                    <li>Citologia</li>
+                                    <li>Genética</li>
+                                    <li>Ecologia</li>
+                                    <li>Evolução</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- História -->
+                    <div class="subject-card" data-level="medio" data-area="humanas">
+                        <div class="subject-header">
+                            <div class="subject-icon">🏛️</div>
+                            <div class="subject-info">
+                                <h3>História</h3>
+                                <span class="subject-level">Ensino Médio</span>
+                            </div>
+                        </div>
+                        <div class="subject-content">
+                            <p class="subject-description">
+                                Estudo do passado humano e suas implicações no presente, com foco na história do Brasil.
+                            </p>
+                            <div class="subject-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Carga Horária:</span>
+                                    <span class="detail-value">120h/ano</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Professores:</span>
+                                    <span class="detail-value">2</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Turmas:</span>
+                                    <span class="detail-value">8</span>
+                                </div>
+                            </div>
+                            <div class="subject-topics">
+                                <h4>Principais Tópicos:</h4>
+                                <ul class="topics-list">
+                                    <li>História do Brasil</li>
+                                    <li>História Geral</li>
+                                    <li>História Contemporânea</li>
+                                    <li>História da Arte</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Matérias Técnicas -->
+            <section class="subjects-section">
+                <h2 class="section-title">Cursos Técnicos</h2>
+                <div class="subjects-grid" id="tecnicoSubjects">
+                    <!-- Programação -->
+                    <div class="subject-card" data-level="tecnico" data-area="tecnologia">
+                        <div class="subject-header">
+                            <div class="subject-icon">💻</div>
+                            <div class="subject-info">
+                                <h3>Programação</h3>
+                                <span class="subject-level">Técnico</span>
+                            </div>
+                        </div>
+                        <div class="subject-content">
+                            <p class="subject-description">
+                                Desenvolvimento de software e aplicações utilizando linguagens de programação modernas.
+                            </p>
+                            <div class="subject-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Carga Horária:</span>
+                                    <span class="detail-value">320h/ano</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Professores:</span>
+                                    <span class="detail-value">3</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Turmas:</span>
+                                    <span class="detail-value">4</span>
+                                </div>
+                            </div>
+                            <div class="subject-topics">
+                                <h4>Principais Tópicos:</h4>
+                                <ul class="topics-list">
+                                    <li>Python</li>
+                                    <li>Java</li>
+                                    <li>C#</li>
+                                    <li>JavaScript</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Banco de Dados -->
+                    <div class="subject-card" data-level="tecnico" data-area="tecnologia">
+                        <div class="subject-header">
+                            <div class="subject-icon">🗄️</div>
+                            <div class="subject-info">
+                                <h3>Banco de Dados</h3>
+                                <span class="subject-level">Técnico</span>
+                            </div>
+                        </div>
+                        <div class="subject-content">
+                            <p class="subject-description">
+                                Projeto, implementação e administração de sistemas de gerenciamento de dados.
+                            </p>
+                            <div class="subject-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Carga Horária:</span>
+                                    <span class="detail-value">240h/ano</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Professores:</span>
+                                    <span class="detail-value">2</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Turmas:</span>
+                                    <span class="detail-value">4</span>
+                                </div>
+                            </div>
+                            <div class="subject-topics">
+                                <h4>Principais Tópicos:</h4>
+                                <ul class="topics-list">
+                                    <li>SQL</li>
+                                    <li>MySQL</li>
+                                    <li>PostgreSQL</li>
+                                    <li>NoSQL</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Redes de Computadores -->
+                    <div class="subject-card" data-level="tecnico" data-area="tecnologia">
+                        <div class="subject-header">
+                            <div class="subject-icon">🌐</div>
+                            <div class="subject-info">
+                                <h3>Redes de Computadores</h3>
+                                <span class="subject-level">Técnico</span>
+                            </div>
+                        </div>
+                        <div class="subject-content">
+                            <p class="subject-description">
+                                Configuração, manutenção e segurança de redes de computadores e sistemas de comunicação.
+                            </p>
+                            <div class="subject-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Carga Horária:</span>
+                                    <span class="detail-value">280h/ano</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Professores:</span>
+                                    <span class="detail-value">2</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Turmas:</span>
+                                    <span class="detail-value">3</span>
+                                </div>
+                            </div>
+                            <div class="subject-topics">
+                                <h4>Principais Tópicos:</h4>
+                                <ul class="topics-list">
+                                    <li>Protocolos de Rede</li>
+                                    <li>Cabeamento Estruturado</li>
+                                    <li>Segurança</li>
+                                    <li>Servidores</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gestão Empresarial -->
+                    <div class="subject-card" data-level="tecnico" data-area="humanas">
+                        <div class="subject-header">
+                            <div class="subject-icon">📊</div>
+                            <div class="subject-info">
+                                <h3>Gestão Empresarial</h3>
+                                <span class="subject-level">Técnico</span>
+                            </div>
+                        </div>
+                        <div class="subject-content">
+                            <p class="subject-description">
+                                Fundamentos da administração empresarial, planejamento estratégico e gestão de pessoas.
+                            </p>
+                            <div class="subject-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Carga Horária:</span>
+                                    <span class="detail-value">200h/ano</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Professores:</span>
+                                    <span class="detail-value">2</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Turmas:</span>
+                                    <span class="detail-value">3</span>
+                                </div>
+                            </div>
+                            <div class="subject-topics">
+                                <h4>Principais Tópicos:</h4>
+                                <ul class="topics-list">
+                                    <li>Planejamento</li>
+                                    <li>Organização</li>
+                                    <li>Direção</li>
+                                    <li>Controle</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contabilidade -->
+                    <div class="subject-card" data-level="tecnico" data-area="humanas">
+                        <div class="subject-header">
+                            <div class="subject-icon">💰</div>
+                            <div class="subject-info">
+                                <h3>Contabilidade</h3>
+                                <span class="subject-level">Técnico</span>
+                            </div>
+                        </div>
+                        <div class="subject-content">
+                            <p class="subject-description">
+                                Registro, análise e interpretação dos fatos contábeis e financeiros das empresas.
+                            </p>
+                            <div class="subject-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Carga Horária:</span>
+                                    <span class="detail-value">240h/ano</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Professores:</span>
+                                    <span class="detail-value">2</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Turmas:</span>
+                                    <span class="detail-value">3</span>
+                                </div>
+                            </div>
+                            <div class="subject-topics">
+                                <h4>Principais Tópicos:</h4>
+                                <ul class="topics-list">
+                                    <li>Contabilidade Geral</li>
+                                    <li>Contabilidade de Custos</li>
+                                    <li>Análise Financeira</li>
+                                    <li>Legislação Fiscal</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Eletrônica -->
+                    <div class="subject-card" data-level="tecnico" data-area="tecnologia">
+                        <div class="subject-header">
+                            <div class="subject-icon">⚙️</div>
+                            <div class="subject-info">
+                                <h3>Eletrônica</h3>
+                                <span class="subject-level">Técnico</span>
+                            </div>
+                        </div>
+                        <div class="subject-content">
+                            <p class="subject-description">
+                                Fundamentos da eletrônica analógica e digital, circuitos e sistemas eletrônicos.
+                            </p>
+                            <div class="subject-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Carga Horária:</span>
+                                    <span class="detail-value">280h/ano</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Professores:</span>
+                                    <span class="detail-value">2</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Turmas:</span>
+                                    <span class="detail-value">2</span>
+                                </div>
+                            </div>
+                            <div class="subject-topics">
+                                <h4>Principais Tópicos:</h4>
+                                <ul class="topics-list">
+                                    <li>Circuitos Analógicos</li>
+                                    <li>Circuitos Digitais</li>
+                                    <li>Microcontroladores</li>
+                                    <li>Instrumentação</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 ETEC LAURO GOMES - Escola Técnica Estadual. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="subjects.js"></script>
+</body>
+</html>

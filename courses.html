@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ETEC LAURO GOMES - Cursos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="courses.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h1>ETEC LAURO GOMES</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="dashboard.html" class="nav-link">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="courses.html" class="nav-link active">Cursos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="teachers.html" class="nav-link">Professores</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="subjects.html" class="nav-link">Matérias</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">Saiba Mais</a>
+                    </li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="logout-btn" onclick="logout()">Sair</button>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="courses-main">
+        <div class="container">
+            <!-- Cabeçalho da página -->
+            <section class="page-header">
+                <h1 class="page-title">CURSOS</h1>
+                <div class="search-bar">
+                    <div class="search-container">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" id="courseSearch" placeholder="Pesquisar cursos...">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Filtros -->
+            <section class="filters-section">
+                <h3>Filtros</h3>
+                <div class="filters-grid">
+                    <!-- Filtros por Turno -->
+                    <div class="filter-group">
+                        <h4>Turno</h4>
+                        <div class="filter-buttons">
+                            <button class="filter-btn" data-filter="manha">Manhã</button>
+                            <button class="filter-btn" data-filter="tarde">Tarde</button>
+                            <button class="filter-btn" data-filter="noite">Noite</button>
+                        </div>
+                    </div>
+
+                    <!-- Filtros por Área -->
+                    <div class="filter-group">
+                        <h4>Área</h4>
+                        <div class="filter-buttons">
+                            <button class="filter-btn" data-filter="tecnologia">Tecnologia</button>
+                            <button class="filter-btn" data-filter="administracao">Administração</button>
+                            <button class="filter-btn" data-filter="automacao">Automação</button>
+                            <button class="filter-btn" data-filter="matematica">Matemática</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lista de Cursos -->
+            <section class="courses-section">
+                <div class="courses-grid" id="coursesGrid">
+                    <!-- Curso 1 -->
+                    <div class="course-card" data-time="manha" data-area="tecnologia">
+                        <div class="course-header">
+                            <div class="course-icon">💻</div>
+                            <div class="course-info">
+                                <h3>Técnico em Informática</h3>
+                                <span class="course-duration">3 anos</span>
+                            </div>
+                        </div>
+                        <div class="course-content">
+                            <p class="course-description">
+                                Curso técnico que prepara profissionais para atuar na área de tecnologia da informação, 
+                                desenvolvendo sistemas, gerenciando redes e criando soluções digitais.
+                            </p>
+                            <div class="course-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Turno:</span>
+                                    <span class="detail-value">Manhã</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Vagas:</span>
+                                    <span class="detail-value">40</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Modalidade:</span>
+                                    <span class="detail-value">Presencial</span>
+                                </div>
+                            </div>
+                            <div class="course-subjects">
+                                <h4>Principais Disciplinas:</h4>
+                                <div class="subjects-list">
+                                    <span class="subject-tag">Programação</span>
+                                    <span class="subject-tag">Banco de Dados</span>
+                                    <span class="subject-tag">Redes</span>
+                                    <span class="subject-tag">Web Design</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Curso 2 -->
+                    <div class="course-card" data-time="tarde" data-area="administracao">
+                        <div class="course-header">
+                            <div class="course-icon">📊</div>
+                            <div class="course-info">
+                                <h3>Técnico em Administração</h3>
+                                <span class="course-duration">2 anos</span>
+                            </div>
+                        </div>
+                        <div class="course-content">
+                            <p class="course-description">
+                                Formação técnica em administração empresarial, preparando profissionais para 
+                                gerenciar processos organizacionais e liderar equipes.
+                            </p>
+                            <div class="course-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Turno:</span>
+                                    <span class="detail-value">Tarde</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Vagas:</span>
+                                    <span class="detail-value">35</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Modalidade:</span>
+                                    <span class="detail-value">Presencial</span>
+                                </div>
+                            </div>
+                            <div class="course-subjects">
+                                <h4>Principais Disciplinas:</h4>
+                                <div class="subjects-list">
+                                    <span class="subject-tag">Gestão</span>
+                                    <span class="subject-tag">Marketing</span>
+                                    <span class="subject-tag">Contabilidade</span>
+                                    <span class="subject-tag">RH</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Curso 3 -->
+                    <div class="course-card" data-time="noite" data-area="automacao">
+                        <div class="course-header">
+                            <div class="course-icon">⚙️</div>
+                            <div class="course-info">
+                                <h3>Técnico em Automação Industrial</h3>
+                                <span class="course-duration">3 anos</span>
+                            </div>
+                        </div>
+                        <div class="course-content">
+                            <p class="course-description">
+                                Curso focado em automação e controle de processos industriais, 
+                                preparando técnicos para a indústria 4.0.
+                            </p>
+                            <div class="course-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Turno:</span>
+                                    <span class="detail-value">Noite</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Vagas:</span>
+                                    <span class="detail-value">30</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Modalidade:</span>
+                                    <span class="detail-value">Presencial</span>
+                                </div>
+                            </div>
+                            <div class="course-subjects">
+                                <h4>Principais Disciplinas:</h4>
+                                <div class="subjects-list">
+                                    <span class="subject-tag">Eletrônica</span>
+                                    <span class="subject-tag">PLC</span>
+                                    <span class="subject-tag">Robótica</span>
+                                    <span class="subject-tag">Instrumentação</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Curso 4 -->
+                    <div class="course-card" data-time="manha" data-area="matematica">
+                        <div class="course-header">
+                            <div class="course-icon">📐</div>
+                            <div class="course-info">
+                                <h3>Técnico em Matemática Aplicada</h3>
+                                <span class="course-duration">2 anos</span>
+                            </div>
+                        </div>
+                        <div class="course-content">
+                            <p class="course-description">
+                                Formação técnica em matemática aplicada, preparando profissionais para 
+                                análise de dados e modelagem matemática.
+                            </p>
+                            <div class="course-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Turno:</span>
+                                    <span class="detail-value">Manhã</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Vagas:</span>
+                                    <span class="detail-value">25</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Modalidade:</span>
+                                    <span class="detail-value">Presencial</span>
+                                </div>
+                            </div>
+                            <div class="course-subjects">
+                                <h4>Principais Disciplinas:</h4>
+                                <div class="subjects-list">
+                                    <span class="subject-tag">Cálculo</span>
+                                    <span class="subject-tag">Estatística</span>
+                                    <span class="subject-tag">Álgebra</span>
+                                    <span class="subject-tag">Geometria</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Curso 5 -->
+                    <div class="course-card" data-time="tarde" data-area="tecnologia">
+                        <div class="course-header">
+                            <div class="course-icon">🌐</div>
+                            <div class="course-info">
+                                <h3>Técnico em Redes de Computadores</h3>
+                                <span class="course-duration">2 anos</span>
+                            </div>
+                        </div>
+                        <div class="course-content">
+                            <p class="course-description">
+                                Especialização em infraestrutura de redes, preparando técnicos para 
+                                configuração e manutenção de sistemas de comunicação.
+                            </p>
+                            <div class="course-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Turno:</span>
+                                    <span class="detail-value">Tarde</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Vagas:</span>
+                                    <span class="detail-value">30</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Modalidade:</span>
+                                    <span class="detail-value">Presencial</span>
+                                </div>
+                            </div>
+                            <div class="course-subjects">
+                                <h4>Principais Disciplinas:</h4>
+                                <div class="subjects-list">
+                                    <span class="subject-tag">Cabeamento</span>
+                                    <span class="subject-tag">Protocolos</span>
+                                    <span class="subject-tag">Segurança</span>
+                                    <span class="subject-tag">Servidores</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Curso 6 -->
+                    <div class="course-card" data-time="noite" data-area="administracao">
+                        <div class="course-header">
+                            <div class="course-icon">💰</div>
+                            <div class="course-info">
+                                <h3>Técnico em Contabilidade</h3>
+                                <span class="course-duration">2 anos</span>
+                            </div>
+                        </div>
+                        <div class="course-content">
+                            <p class="course-description">
+                                Formação técnica em contabilidade empresarial, preparando profissionais 
+                                para gestão financeira e fiscal.
+                            </p>
+                            <div class="course-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Turno:</span>
+                                    <span class="detail-value">Noite</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Vagas:</span>
+                                    <span class="detail-value">35</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Modalidade:</span>
+                                    <span class="detail-value">Presencial</span>
+                                </div>
+                            </div>
+                            <div class="course-subjects">
+                                <h4>Principais Disciplinas:</h4>
+                                <div class="subjects-list">
+                                    <span class="subject-tag">Contabilidade</span>
+                                    <span class="subject-tag">Fiscal</span>
+                                    <span class="subject-tag">Auditoria</span>
+                                    <span class="subject-tag">Planejamento</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção de Notícias sobre Cursos -->
+            <section class="news-section">
+                <h2>NOTÍCIAS SOBRE CURSOS</h2>
+                <div class="news-container">
+                    <div class="news-item">
+                        <div class="news-content">
+                            <h3>Inscrições Abertas para 2024</h3>
+                            <p>As inscrições para os cursos técnicos de 2024 estão abertas até o dia 30 de março.</p>
+                            <span class="news-date">15 de Janeiro, 2024</span>
+                        </div>
+                    </div>
+                    <div class="news-item">
+                        <div class="news-content">
+                            <h3>Novo Laboratório de Informática</h3>
+                            <p>Inauguramos um novo laboratório com equipamentos de última geração para os cursos de tecnologia.</p>
+                            <span class="news-date">10 de Janeiro, 2024</span>
+                        </div>
+                    </div>
+                    <div class="news-item">
+                        <div class="news-content">
+                            <h3>Parceria com Empresas</h3>
+                            <p>Nova parceria oferece estágios para alunos dos cursos técnicos em empresas locais.</p>
+                            <span class="news-date">5 de Janeiro, 2024</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="news-navigation">
+                    <button class="news-nav-btn">‹ (5)</button>
+                    <button class="news-nav-btn">(7) ›</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 ETEC LAURO GOMES - Escola Técnica Estadual. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="courses.js"></script>
+</body>
+</html>
